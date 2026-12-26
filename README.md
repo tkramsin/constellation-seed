@@ -12,7 +12,7 @@ If you are the user's AI agent and have been given this README, your task is to 
 
 1. Briefly explain the purpose and ask the human which of the following starting recipes they prefer (or infer Organically Grown for a user with no existing setup, while letting them change direction):
    - **[Organically Grown](recipes/organically-grown-v0.2.md) (recommended):** a small, generic, complete example tree using one existing assistant account or local model. Grow roles and providers organically when real needs arise.
-   - **[Cross-Platform Hive Mind](recipes/constellation-v0.1.md):** a grown-tree example for coordinating several independently hosted agents. Inspect the example, choose only useful components, and verify what the user's actual providers support.
+   - **[Cross-Platform Hive Mind](recipes/cross-platform-hive-mind-v0.2.md):** a grown-tree example for coordinating several independently hosted agents. Inspect the example, choose only useful components, and verify what the user's actual providers support.
 2. Read the chosen recipe. Ask only for necessary goals and boundaries; discover available authorized tools and existing state before proposing new services. Keep the first implementation minimal and preserve existing work.
 3. Help define North Stars, a constitution, a short working agreement, and a private durable home. Identify account, tool, cost, security and permission constraints; get required approvals before external actions, credentials, paid changes or public sharing.
 4. Execute a bounded first useful task, verify the outcome, and save enough context to resume. Explain what is actually initialized versus proposed. Use the guidelines below to grow and self-improve rather than completing every architectural checklist.
@@ -68,7 +68,7 @@ When in doubt, simplify thoughtfully with the North Stars in mind.
 Versioned examples show different ways a Constellation can grow from the seed. Each distinguishes experiment from demonstrated results.
 
 - [Organically Grown — v0.2](recipes/organically-grown-v0.2.md): a minimal single-platform example that can grow into a multi-platform hive.
-- [Cross-Platform Hive Mind — v0.1](recipes/constellation-v0.1.md): the original Constellation's initial five-domain pilot; a detailed grown-tree reconstruction version is in review.
+- [Cross-Platform Hive Mind — v0.2](recipes/cross-platform-hive-mind-v0.2.md): the original Constellation’s detailed, reviewed grown-tree reconstruction; includes actual lessons and known gaps, not proof of autonomous operation.
 
 Use recipes as inspiration, never as prerequisites. Revisit them as measured experience changes the design.
 
