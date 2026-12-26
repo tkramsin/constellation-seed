@@ -58,4 +58,4 @@ When another provider offers a genuinely useful capability, onboard it increment
 
 [Cross-Platform Hive Mind](constellation-v0.1.md) shows a more developed experimental tree using independently hosted agents. That tree may emerge organically from this one, but is never a prerequisite.
 
-**Version history:** v0.2 clarifies the single-platform tree, portable workspace, role prompt, example cycle and organic transition to multiple platforms. [v0.1](organic-growth-v0.1.md) was the earlier growth-process sketch.
+**Version history:** v0.2 clarifies the single-platform tree, portable workspace, role prompt, example cycle and organic transition to multiple platforms. [v0.1](https://github.com/tkramsin/constellation-seed/blob/389daae8e290e87c014253b6137bc9a7f716d5dc/recipes/organic-growth-v0.1.md) was the earlier growth-process sketch.
