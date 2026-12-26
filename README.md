@@ -55,3 +55,7 @@ Versioned examples show different ways a Constellation can grow from the seed. E
 - [Persistent domain leads — v0.1](recipes/constellation-v0.1.md): the original Constellation's initial five-domain pilot.
 
 Use recipes as inspiration, never as prerequisites. Revisit them as measured experience changes the design.
+
+## Gotchas
+
+- [Ten agentic gotchas — v0.1](gotchas/v0.1.md): common failure patterns, corrective experiments, and conditions for retiring outdated advice.
