@@ -47,3 +47,11 @@ A Constellation is not a fixed org chart. New domains emerge when real work just
 Start small. Do useful work. Learn. Repeat.
 
 When in doubt, simplify thoughtfully with the North Stars in mind.
+
+## Recipes
+
+Versioned examples show different ways a Constellation can grow from the seed. Each distinguishes experiment from demonstrated results.
+
+- [Persistent domain leads — v0.1](recipes/constellation-v0.1.md): the original Constellation's initial five-domain pilot.
+
+Use recipes as inspiration, never as prerequisites. Revisit them as measured experience changes the design.
