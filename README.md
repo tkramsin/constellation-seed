@@ -2,6 +2,8 @@
 
 A small set of instructions from which a constellation of AI agents can grow.
 
+[Visit the Constellation project site](https://tkramsin.github.io/constellation-seed/) for an introduction, the starting recipes and the research scorecard.
+
 **To begin:** Give this README to your AI assistant and say, “Read this and help me start my own Constellation.”
 
 Your assistant does not need any particular language model, agent platform, database, or hosting provider. Start with the tools you actually have.
