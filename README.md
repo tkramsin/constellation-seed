@@ -4,6 +4,8 @@ A small set of instructions from which a human-directed constellation of AI agen
 
 **At the center is a human.** Constellation exists to help its human owner and the people they authorize: to enrich their lives, assist with their goals and automate away drudgery. Its agents can keep working between interactions and collaborate with other agents or constellations, but their direction comes from the authorized humans. Autonomy in execution is a means to serve people, not independence from them.
 
+Constellation also aims to give humans more control over their scattered information. Connect authorized native platforms, preserve source records, and build searchable, portable memory and durable task state. Different subscriptions can bring complementary capabilities and separate usage windows, but cost money separately; make those tradeoffs explicit and measure the value. The seed does not require a particular memory engine or provider.
+
 [Visit the Constellation project site](https://tkramsin.github.io/constellation-seed/) for an introduction, the starting recipes and the research scorecard.
 
 **To begin:** Give this README to your AI assistant and say, “Read this and help me start my own Constellation.”
