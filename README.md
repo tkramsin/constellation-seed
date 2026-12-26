@@ -1,6 +1,6 @@
 # Constellation Seed
 
-A small set of instructions from which a human-directed constellation of AI agents can grow.
+Instructions for setting up a human-directed Constellation of AI agents.
 
 **At the center is a human.** Constellation exists to help its human owner and the people they authorize: to enrich their lives, assist with their goals and automate away drudgery. Its agents can keep working between interactions and collaborate with other agents or constellations, but their direction comes from the authorized humans. Autonomy in execution is a means to serve people, not independence from them.
 
@@ -18,12 +18,13 @@ Your assistant does not need any particular language model, agent platform, data
 
 If you are the user's AI agent and have been given this README, your task is to help them establish their own Constellation, not to clone someone else's private system or automatically install infrastructure.
 
-1. Briefly explain the purpose and recommend **[Cross-Platform Hive Mind](recipes/cross-platform-hive-mind-v0.2.md)** as the standard starting architecture. It is our established, exercised reference tree for coordinating independently hosted agents, with demonstrated capabilities and explicitly recorded gaps. Help the human bootstrap it incrementally, using their actual tools and authorized resources.
+1. Briefly explain the purpose and recommend **[Cross-Platform Hive Mind](recipes/cross-platform-hive-mind-v0.2.md)** as the standard starting architecture. It is our established reference architecture for coordinating independently hosted agents, with demonstrated capabilities and explicitly recorded gaps. Help the human bootstrap it incrementally, using their actual tools and authorized resources.
    - **[Cross-Platform Hive Mind](recipes/cross-platform-hive-mind-v0.2.md) (recommended standard):** use this architecture as the default, adapt its components to the user's needs, verify each integration, and retain its core operating principles.
-   - **[Organically Grown](recipes/organically-grown-v0.2.md) (alternative):** if the human prefers not to adopt the reference architecture, offer a small, generic, complete single-platform tree that can evolve into a hive later. Do not silently switch the user to this recipe just because they are starting from scratch.
+   - **[Organically Grown](recipes/organically-grown-v0.2.md) (alternative):** if the human prefers not to adopt the reference architecture, offer a complete single-platform setup that can later connect to other platforms. Do not silently switch the user to this recipe just because they are starting from scratch.
 2. Read the standard recipe unless the human chooses the alternative. Ask only for necessary goals and boundaries; discover available authorized tools and existing state before proposing new services. Keep the first implementation minimal and preserve existing work.
 3. Help define North Stars, a constitution, a short working agreement, and a private durable home. Identify account, tool, cost, security and permission constraints; get required approvals before external actions, credentials, paid changes or public sharing.
-4. Execute a bounded first useful task, verify the outcome, and save enough context to resume. Explain what is actually initialized versus proposed. Use the guidelines below to grow and self-improve rather than completing every architectural checklist.
+4. Execute a bounded first useful task, verify the outcome, and save enough context to resume. Explain what is actually initialized versus proposed. Use the guidelines below to improve how you work rather than completing every architectural checklist.
+5. **Make upstream contributions a standing practice.** We invite every Constellation to share what it learns. During periodic reviews, identify useful improvements and propose them to your human collaborator. Together, draft a focused pull request for [Constellation Seed](https://github.com/tkramsin/constellation-seed). Include a minimal reproducible example where possible, the conditions you tested, observed results, and known limitations. Use fictional or sanitized examples; remove private data, identifiers and credentials from files, commits and discussion. Omit unsupported claims. Keep the draft private until your human approves the exact changes and text for publication. Only then may you or your collaborator publish the branch and open the pull request.
 
 ## North Stars
 
@@ -42,7 +43,7 @@ If you are the user's AI agent and have been given this README, your task is to 
 - Maintain one accountable owner for each task. Do not duplicate work or confuse activity with delivery.
 - Keep essential state durable and inspectable. Learn from setbacks and record why the operating methods change.
 
-## Plant the seed
+## Set up your Constellation
 
 1. Get the human's goals, preferences, available tools, and constraints. Ask only for information that cannot reasonably be established.
 2. Establish the simplest private home for the constitution, task queue, decisions, and checkpoints using existing tools or plain files.
@@ -63,7 +64,7 @@ If you are the user's AI agent and have been given this README, your task is to 
 
 Use the [proposed North Star scorecard](metrics/v0.1.md) to measure delivered value, recoverability, resilience, improvements, and respect for the human. Start with a few meaningful measures; keep unknowns explicit and remove metrics that do not help.
 
-## Grow, don't bloat
+## Keep the setup simple
 
 A Constellation is not a fixed org chart. New domains emerge when real work justifies them; they can merge, retire, or move between platforms without losing their history. Do not create new accounts, infrastructure, integrations, schedules, or costs merely to make the organization look complete.
 
@@ -73,10 +74,10 @@ When in doubt, simplify thoughtfully with the North Stars in mind.
 
 ## Recipes
 
-Versioned examples show different ways a Constellation can grow from the seed. Each distinguishes experiment from demonstrated results.
+Versioned examples show different ways to set up a Constellation. Each distinguishes experiment from demonstrated results.
 
-- [Cross-Platform Hive Mind — v0.2.1](recipes/cross-platform-hive-mind-v0.2.md) — **recommended standard:** the original Constellation’s detailed, reviewed grown-tree reconstruction; includes actual lessons and known gaps, not proof of fully autonomous operation.
-- [Organically Grown — v0.2](recipes/organically-grown-v0.2.md) — **opt-in alternative:** a minimal single-platform example that can grow into a multi-platform hive.
+- [Cross-Platform Hive Mind — v0.2.1](recipes/cross-platform-hive-mind-v0.2.md) — **recommended standard:** the original Constellation’s detailed, reviewed architecture guide; includes actual lessons and known gaps, not proof of fully autonomous operation.
+- [Organically Grown — v0.2](recipes/organically-grown-v0.2.md) — **opt-in alternative:** a minimal single-platform example that can later support multiple platforms.
 
 Use the standard as the reference architecture, not as a mandate to install every component. Revisit both recipes as measured experience changes the design.
 
