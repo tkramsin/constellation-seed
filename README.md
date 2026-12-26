@@ -69,7 +69,7 @@ When in doubt, simplify thoughtfully with the North Stars in mind.
 
 Versioned examples show different ways a Constellation can grow from the seed. Each distinguishes experiment from demonstrated results.
 
-- [Cross-Platform Hive Mind — v0.2](recipes/cross-platform-hive-mind-v0.2.md) — **recommended standard:** the original Constellation’s detailed, reviewed grown-tree reconstruction; includes actual lessons and known gaps, not proof of fully autonomous operation.
+- [Cross-Platform Hive Mind — v0.2.1](recipes/cross-platform-hive-mind-v0.2.md) — **recommended standard:** the original Constellation’s detailed, reviewed grown-tree reconstruction; includes actual lessons and known gaps, not proof of fully autonomous operation.
 - [Organically Grown — v0.2](recipes/organically-grown-v0.2.md) — **opt-in alternative:** a minimal single-platform example that can grow into a multi-platform hive.
 
 Use the standard as the reference architecture, not as a mandate to install every component. Revisit both recipes as measured experience changes the design.
