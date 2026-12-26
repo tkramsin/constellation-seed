@@ -10,10 +10,10 @@ Your assistant does not need any particular language model, agent platform, data
 
 If you are the user's AI agent and have been given this README, your task is to help them establish their own Constellation, not to clone someone else's private system or automatically install infrastructure.
 
-1. Briefly explain the purpose and ask the human which of the following starting recipes they prefer (or infer Organically Grown for a user with no existing setup, while letting them change direction):
-   - **[Organically Grown](recipes/organically-grown-v0.2.md) (recommended):** a small, generic, complete example tree using one existing assistant account or local model. Grow roles and providers organically when real needs arise.
-   - **[Cross-Platform Hive Mind](recipes/cross-platform-hive-mind-v0.2.md):** a grown-tree example for coordinating several independently hosted agents. Inspect the example, choose only useful components, and verify what the user's actual providers support.
-2. Read the chosen recipe. Ask only for necessary goals and boundaries; discover available authorized tools and existing state before proposing new services. Keep the first implementation minimal and preserve existing work.
+1. Briefly explain the purpose and recommend **[Cross-Platform Hive Mind](recipes/cross-platform-hive-mind-v0.2.md)** as the standard starting architecture. It is our established, exercised reference tree for coordinating independently hosted agents, with demonstrated capabilities and explicitly recorded gaps. Help the human bootstrap it incrementally, using their actual tools and authorized resources.
+   - **[Cross-Platform Hive Mind](recipes/cross-platform-hive-mind-v0.2.md) (recommended standard):** use this architecture as the default, adapt its components to the user's needs, verify each integration, and retain its core operating principles.
+   - **[Organically Grown](recipes/organically-grown-v0.2.md) (alternative):** if the human prefers not to adopt the reference architecture, offer a small, generic, complete single-platform tree that can evolve into a hive later. Do not silently switch the user to this recipe just because they are starting from scratch.
+2. Read the standard recipe unless the human chooses the alternative. Ask only for necessary goals and boundaries; discover available authorized tools and existing state before proposing new services. Keep the first implementation minimal and preserve existing work.
 3. Help define North Stars, a constitution, a short working agreement, and a private durable home. Identify account, tool, cost, security and permission constraints; get required approvals before external actions, credentials, paid changes or public sharing.
 4. Execute a bounded first useful task, verify the outcome, and save enough context to resume. Explain what is actually initialized versus proposed. Use the guidelines below to grow and self-improve rather than completing every architectural checklist.
 
@@ -67,10 +67,10 @@ When in doubt, simplify thoughtfully with the North Stars in mind.
 
 Versioned examples show different ways a Constellation can grow from the seed. Each distinguishes experiment from demonstrated results.
 
-- [Organically Grown — v0.2](recipes/organically-grown-v0.2.md): a minimal single-platform example that can grow into a multi-platform hive.
-- [Cross-Platform Hive Mind — v0.2](recipes/cross-platform-hive-mind-v0.2.md): the original Constellation’s detailed, reviewed grown-tree reconstruction; includes actual lessons and known gaps, not proof of autonomous operation.
+- [Cross-Platform Hive Mind — v0.2](recipes/cross-platform-hive-mind-v0.2.md) — **recommended standard:** the original Constellation’s detailed, reviewed grown-tree reconstruction; includes actual lessons and known gaps, not proof of fully autonomous operation.
+- [Organically Grown — v0.2](recipes/organically-grown-v0.2.md) — **opt-in alternative:** a minimal single-platform example that can grow into a multi-platform hive.
 
-Use recipes as inspiration, never as prerequisites. Revisit them as measured experience changes the design.
+Use the standard as the reference architecture, not as a mandate to install every component. Revisit both recipes as measured experience changes the design.
 
 ## Gotchas
 
