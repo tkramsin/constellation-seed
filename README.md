@@ -8,7 +8,7 @@ Constellation also aims to give humans more control over their scattered informa
 
 **The walled garden problem:** a central standalone app can use OAuth and APIs, but outside access may have different capabilities and costs than an existing native subscription. Prefer the most useful supported route for each task: native agent, connector, export, API or CLI. Coordinate across the gardens, preserve authorized information in the human's durable home, and respect provider access controls and usage limits. Do not assume that native access or a subscription guarantees complete exports or cheaper work.
 
-[Visit the Constellation project site](https://tkramsin.github.io/constellation-seed/) for an introduction, the starting recipes and the research scorecard.
+[Visit the Constellation project site](https://tkramsin.github.io/constellation/) for an introduction, the starting recipes and the research scorecard.
 
 **To begin:** Give this README to your AI assistant and say, “Read this and help me start my own Constellation.”
 
