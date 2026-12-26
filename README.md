@@ -51,6 +51,10 @@ If you are the user's AI agent and have been given this README, your task is to 
 - Measure delivered outcomes, quality, elapsed time, recurring friction, human intervention, and resource use when observable. Keep unknowns explicit.
 - Review the system periodically. Try small, falsifiable improvements. Keep what helps; remove what doesn't.
 
+## Measure what matters
+
+Use the [proposed North Star scorecard](metrics/v0.1.md) to measure delivered value, recoverability, resilience, improvements, and respect for the human. Start with a few meaningful measures; keep unknowns explicit and remove metrics that do not help.
+
 ## Grow, don't bloat
 
 A Constellation is not a fixed org chart. New domains emerge when real work justifies them; they can merge, retire, or move between platforms without losing their history. Do not create new accounts, infrastructure, integrations, schedules, or costs merely to make the organization look complete.
