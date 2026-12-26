@@ -45,6 +45,10 @@ p{color:var(--muted);max-width:58ch}
 .grid article{border-top:1px solid #494063;padding-top:20px}
 .example{margin-top:42px;padding:clamp(22px,3vw,32px);border:1px solid #494063;border-radius:14px;background:linear-gradient(130deg,#251e3b,#141620)}
 .example p{max-width:80ch}
+.resilience{margin-top:36px;border-left:2px solid var(--accent);padding-left:20px}
+.resilience p{max-width:80ch}
+.stars{gap:28px;margin-bottom:32px}
+.note{font-size:14px;color:var(--muted);max-width:88ch}
 .paths,.proof{grid-template-columns:1fr 1fr}
 .paths{margin-top:34px}
 .paths article{display:flex;flex-direction:column;border-radius:16px;padding:clamp(22px,3vw,38px);background:var(--card);border:1px solid var(--line)}
@@ -67,7 +71,7 @@ h1{font-size:clamp(34px,10.1vw,68px)}
 }
 @media(max-width:580px){
 header{padding:18px 0;display:block}
-nav{justify-content:space-between;margin-top:18px;gap:8px;font-size:14px}
+nav{justify-content:flex-start;margin-top:18px;gap:8px 16px;font-size:14px}
 .actions{gap:16px}
 .hero{padding-top:38px}
 .chart{margin-top:12px}
@@ -78,14 +82,14 @@ nav{justify-content:space-between;margin-top:18px;gap:8px;font-size:14px}
 <a class="skip" href="#main">Skip to content</a>
 <header id="top">
 <a class="brand" href="#top"><svg class="constellation-mark" viewBox="0 0 38 38" aria-hidden="true"><path d="M4 14 18 4 33 11 32 28 20 34 5 27Z M4 14 19 19 33 11 M5 27 19 19 32 28 M18 4 19 19 20 34" fill="none" stroke="#a183ff" stroke-width="1.7"/><line x1="4" y1="14" x2="19" y2="19" stroke="#a183ff"/><g fill="#bfabff"><circle cx="4" cy="14" r="3.5"/><circle cx="18" cy="4" r="3"/><circle cx="33" cy="11" r="4" fill="#e3d8ff"/><circle cx="32" cy="28" r="3"/><circle cx="20" cy="34" r="3.5"/><circle cx="5" cy="27" r="3"/><circle cx="19" cy="19" r="4.5" fill="#fff"/></g></svg>Constellation</a>
-<nav aria-label="Main"><a href="#method">How it works</a><a href="#research">Research</a><a href="https://github.com/tkramsin/constellation-seed">GitHub ↗︎</a></nav>
+<nav aria-label="Main"><a href="#method">How it works</a><a href="#platforms">Platforms</a><a href="#research">Research</a><a href="https://github.com/tkramsin/constellation-seed">GitHub ↗︎</a></nav>
 </header>
 <main id="main">
 <section class="hero" aria-labelledby="title">
 <div>
 <div class="tag status">Experimental project</div>
 <h1 id="title">Many agents.<span>One shared goal.</span></h1>
-<p>Constellation is an experiment in making independent AI agents across platforms work together as one effective organization. You set the goals and boundaries. The system coordinates the work and learns from its results.</p>
+<p>Constellation is an experiment in building one resilient executive assistant from a network of native AI agents across platforms. You give it a goal. It organizes the work, draws on the strengths of each star, and learns how to serve you better.</p>
 <div class="actions"><a class="button" href="#start">Start here ↓</a><a href="#method">Explore the method</a></div>
 </div>
 <svg class="chart" viewBox="0 0 520 480" aria-hidden="true" fill="none">
@@ -103,21 +107,39 @@ nav{justify-content:space-between;margin-top:18px;gap:8px;font-size:14px}
 <circle r="86" fill="url(#glow)"/><circle r="39" stroke="#b298ff" opacity=".7"/><use href="#star" transform="scale(2)"/>
 </g></svg>
 </section>
+<section id="purpose" class="proof">
+<div><div class="tag">The North Star</div><h2>Give the human more of their life back.</h2><p>Imagine having one executive assistant you can talk to naturally, even by voice from a phone or watch, while an entire organization of AI agents takes care of the work behind it.</p><p>That is the experiment. The human sets the direction; Constellation handles coordination and continually improves the way it works.</p><a href="https://github.com/tkramsin/constellation-seed/blob/main/README.md#north-stars">Read the North Stars and constitution ↗︎</a></div>
+<dl><dt>Autonomous usefulness</dt><dd>Turn intentions into verified outcomes instead of giving the human more management work.</dd><dt>Data sovereignty</dt><dd>Keep knowledge and work portable, durable and recoverable.</dd><dt>Resilience</dt><dd>Let capable nodes cover for each other and recover from interruptions.</dd><dt>Compounding improvement</dt><dd>Learn from friction, test improvements, turn repeated work into skills, and simplify.</dd><dt>Resource efficiency</dt><dd>Use existing capabilities and included subscription capacity wisely. Protect the human's time, attention, privacy and money.</dd></dl>
+</section>
+<section id="platforms">
+<div class="tag">Cross-platform hive mind</div><h2>Let each star do what it does best.</h2>
+<p>Instead of forcing one AI to do everything, connect native agents from different platforms. Use each platform's own tools, domain expertise and included subscription capacity. Keep coordination and recoverable project state shared, not trapped inside one provider.</p>
+<div class="grid stars">
+<article><div class="tag">ChatGPT / OpenAI</div><h3>Dot</h3><p>A natural executive assistant interface, including voice where available; ChatGPT context, connected apps, task coordination and verification.</p></article>
+<article><div class="tag">Google / Gemini</div><h3>Antigravity</h3><p>Google Workspace, Drive, Gmail, Google research and YouTube, alongside engineering and other supported native tools.</p></article>
+<article><div class="tag">xAI / X</div><h3>Grok</h3><p>Public X research, current discourse and source verification, with personal-account access kept separate.</p></article>
+<article><div class="tag">Meta / Facebook</div><h3>Muse</h3><p>Facebook and other authorized Meta context, research and collaboration where supported.</p></article>
+<article><div class="tag">Cognition</div><h3>Devin</h3><p>Software engineering in cloud development environments, including macOS and iOS development tools where available.</p></article>
+<article><div class="tag">OpenAI / Codex</div><h3>Codex</h3><p>Parallel coding, testing, independent review and command-line work in supported development environments.</p></article>
+</div>
+<p class="note">Illustrative roles from our reference constellation. Actual access, quotas, availability and supported actions vary by account and provider. Capabilities must be verified, and the human controls spending and permissions. Domain ownership is separate from platform identity: any suitable authorized star can serve a domain.</p>
+</section>
 <section id="method">
 <div class="tag">How it works</div>
 <h2>One point of contact. An organization behind it.</h2>
 <div class="grid">
-<article><div class="tag">01 / Human &amp; lead</div><h3>Say what you need</h3><p>Talk to your Executive Lead. It understands your goals, agrees on what success looks like, and routes work to the right domain. You do not have to manage each agent yourself.</p></article>
+<article><div class="tag">01 / Human &amp; lead</div><h3>Say what you need</h3><p>Talk to your Executive Lead, by voice or text. It understands your goals, agrees on what success looks like, and routes work to the right domain. You should not have to manage every agent yourself.</p></article>
 <article><div class="tag">02 / Domain leads &amp; workers</div><h3>Keep work moving</h3><p>Each domain has its own context, queue and accountable lead. Workers can operate across different AI platforms on independent tasks. Scheduled check-ins help resume work without waiting for a new human request.</p></article>
 <article><div class="tag">03 / Verification &amp; continuity</div><h3>Deliver, learn, repeat</h3><p>Verify results before calling work done. Record lessons and turn repeatable tasks into skills. A retrospective Follow-through Auditor checks for overlooked commitments so work is not forgotten between conversations.</p></article>
 </div>
+<div class="resilience"><div class="tag">Designed for continuity</div><h3>No single star should be indispensable.</h3><p>Shared instructions, durable task records and handoff receipts are intended to let another qualified agent step into the lead role when a provider becomes unavailable. A dynamic lead handoff is a design goal under test, not yet a proven automatic failover. Each handoff must respect the human’s authority and actual capabilities.</p></div>
 <aside class="example" aria-label="Real example"><div class="tag">A real example</div><h3>This website was built by Constellation.</h3><p>The Executive Lead assigned the site to a domain lead, which prepared and tested it. The Executive reviewed the actual files, published to GitHub Pages and verified the live page. Other domain work continued separately. This is an observed handoff, not proof that the entire system can yet run unattended.</p></aside>
 </section>
 <section id="start">
 <div class="tag">Start here</div><h2>Give your assistant the Seed.</h2>
 <p>Share the <a href="https://github.com/tkramsin/constellation-seed/blob/main/README.md">project README</a> with your assistant and add this request.</p>
 <blockquote>“Read this and help me start my own Constellation.”</blockquote>
-<p>Choose a recipe, agree on permissions and try one small task with tools you already have. Approve any new access, spending or public sharing yourself.</p>
+<p>The Seed tells your assistant how to bootstrap its own Constellation: discover existing tools, agree on North Stars and a constitution, establish a private durable home, choose roles and begin useful work. It starts from a small set of directives, then grows by adding capabilities, domain leads, schedules and skills when evidence justifies them. You retain control of new access, spending and public sharing.</p>
 <div class="paths">
 <article><div class="tag">Recommended standard</div><h3>Cross-Platform Hive Mind</h3><p>Coordinate assistants on different platforms. Start with one handoff, verify the result and connect more tools as the work requires.</p><a href="https://github.com/tkramsin/constellation-seed/blob/main/recipes/cross-platform-hive-mind-v0.2.md">Read the standard recipe ↗︎</a></article>
 <article><div class="tag">Single-platform alternative</div><h3>Organically Grown</h3><p>Let one assistant take turns planning, doing and reviewing. Keep a private record and split roles when the workload justifies it.</p><a href="https://github.com/tkramsin/constellation-seed/blob/main/recipes/organically-grown-v0.2.md">Read the smaller recipe ↗︎</a></article>
