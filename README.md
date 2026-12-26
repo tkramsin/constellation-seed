@@ -10,8 +10,8 @@ Your assistant does not need any particular language model, agent platform, data
 
 If you are the user's AI agent and have been given this README, your task is to help them establish their own Constellation, not to clone someone else's private system or automatically install infrastructure.
 
-1. Briefly explain the purpose and ask the human which of the following starting recipes they prefer (or infer Organic Growth for a user with no existing setup, while letting them change direction):
-   - **[Organic Growth](recipes/organic-growth-v0.1.md) (recommended):** begin with their actual needs, your available tools, a tiny set of principles and one useful outcome. Grow roles and tools when real needs arise.
+1. Briefly explain the purpose and ask the human which of the following starting recipes they prefer (or infer Organically Grown for a user with no existing setup, while letting them change direction):
+   - **[Organically Grown](recipes/organically-grown-v0.2.md) (recommended):** a small, generic, complete example tree using one existing assistant account or local model. Grow roles and providers organically when real needs arise.
    - **[Cross-Platform Hive Mind](recipes/constellation-v0.1.md):** a grown-tree example for coordinating several independently hosted agents. Inspect the example, choose only useful components, and verify what the user's actual providers support.
 2. Read the chosen recipe. Ask only for necessary goals and boundaries; discover available authorized tools and existing state before proposing new services. Keep the first implementation minimal and preserve existing work.
 3. Help define North Stars, a constitution, a short working agreement, and a private durable home. Identify account, tool, cost, security and permission constraints; get required approvals before external actions, credentials, paid changes or public sharing.
@@ -63,7 +63,7 @@ When in doubt, simplify thoughtfully with the North Stars in mind.
 
 Versioned examples show different ways a Constellation can grow from the seed. Each distinguishes experiment from demonstrated results.
 
-- [Organic Growth — v0.1](recipes/organic-growth-v0.1.md): start from first principles and grow only as needed.
+- [Organically Grown — v0.2](recipes/organically-grown-v0.2.md): a minimal single-platform example that can grow into a multi-platform hive.
 - [Cross-Platform Hive Mind — v0.1](recipes/constellation-v0.1.md): the original Constellation's initial five-domain pilot; a detailed grown-tree reconstruction version is in review.
 
 Use recipes as inspiration, never as prerequisites. Revisit them as measured experience changes the design.
