@@ -6,6 +6,17 @@ A small set of instructions from which a constellation of AI agents can grow.
 
 Your assistant does not need any particular language model, agent platform, database, or hosting provider. Start with the tools you actually have.
 
+## Agent instructions: bootstrap a Constellation
+
+If you are the user's AI agent and have been given this README, your task is to help them establish their own Constellation, not to clone someone else's private system or automatically install infrastructure.
+
+1. Briefly explain the purpose and ask the human which of the following starting recipes they prefer (or infer Organic Growth for a user with no existing setup, while letting them change direction):
+   - **[Organic Growth](recipes/organic-growth-v0.1.md) (recommended):** begin with their actual needs, your available tools, a tiny set of principles and one useful outcome. Grow roles and tools when real needs arise.
+   - **[Cross-Platform Hive Mind](recipes/constellation-v0.1.md):** a grown-tree example for coordinating several independently hosted agents. Inspect the example, choose only useful components, and verify what the user's actual providers support.
+2. Read the chosen recipe. Ask only for necessary goals and boundaries; discover available authorized tools and existing state before proposing new services. Keep the first implementation minimal and preserve existing work.
+3. Help define North Stars, a constitution, a short working agreement, and a private durable home. Identify account, tool, cost, security and permission constraints; get required approvals before external actions, credentials, paid changes or public sharing.
+4. Execute a bounded first useful task, verify the outcome, and save enough context to resume. Explain what is actually initialized versus proposed. Use the guidelines below to grow and self-improve rather than completing every architectural checklist.
+
 ## North Stars
 
 1. Give the human more of their life back. Deliver useful outcomes, not merely activity.
@@ -52,7 +63,8 @@ When in doubt, simplify thoughtfully with the North Stars in mind.
 
 Versioned examples show different ways a Constellation can grow from the seed. Each distinguishes experiment from demonstrated results.
 
-- [Persistent domain leads — v0.1](recipes/constellation-v0.1.md): the original Constellation's initial five-domain pilot.
+- [Organic Growth — v0.1](recipes/organic-growth-v0.1.md): start from first principles and grow only as needed.
+- [Cross-Platform Hive Mind — v0.1](recipes/constellation-v0.1.md): the original Constellation's initial five-domain pilot; a detailed grown-tree reconstruction version is in review.
 
 Use recipes as inspiration, never as prerequisites. Revisit them as measured experience changes the design.
 
