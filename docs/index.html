@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Constellation — A field guide to coordinating AI agents</title>
+<title>Constellation — Many agents. One shared goal.</title>
 <meta name="description" content="Start with one useful task. Learn how to coordinate AI agents across tools, keep work recoverable and measure the help you receive.">
 <meta name="theme-color" content="#0c0e15">
 <style>
@@ -43,6 +43,8 @@ p{color:var(--muted);max-width:58ch}
 .grid,.paths,.proof{display:grid;gap:24px}
 .grid{grid-template-columns:repeat(3,1fr);gap:4vw;margin-top:44px}
 .grid article{border-top:1px solid #494063;padding-top:20px}
+.example{margin-top:42px;padding:clamp(22px,3vw,32px);border:1px solid #494063;border-radius:14px;background:linear-gradient(130deg,#251e3b,#141620)}
+.example p{max-width:80ch}
 .paths,.proof{grid-template-columns:1fr 1fr}
 .paths{margin-top:34px}
 .paths article{display:flex;flex-direction:column;border-radius:16px;padding:clamp(22px,3vw,38px);background:var(--card);border:1px solid var(--line)}
@@ -83,7 +85,7 @@ nav{justify-content:space-between;margin-top:18px;gap:8px;font-size:14px}
 <div>
 <div class="tag status">Experimental project</div>
 <h1 id="title">Many agents.<span>One shared goal.</span></h1>
-<p>Constellation is a field guide for getting AI assistants to work together across platforms. You set the boundaries, keep the records and decide what counts as done.</p>
+<p>Constellation is an experiment in making independent AI agents across platforms work together as one effective organization. You set the goals and boundaries. The system coordinates the work and learns from its results.</p>
 <div class="actions"><a class="button" href="#start">Start here ↓</a><a href="#method">Explore the method</a></div>
 </div>
 <svg class="chart" viewBox="0 0 520 480" aria-hidden="true" fill="none">
@@ -103,12 +105,14 @@ nav{justify-content:space-between;margin-top:18px;gap:8px;font-size:14px}
 </section>
 <section id="method">
 <div class="tag">How it works</div>
-<h2>Follow one task from request to proof.</h2>
+<h2>One point of contact. An organization behind it.</h2>
 <div class="grid">
-<article><div class="tag">01 / Define</div><h3>Agree on the result</h3><p>Ask for a reading list of three public papers. Set a deadline, require links and rule out paid sources. One lead owns the result.</p></article>
-<article><div class="tag">02 / Coordinate</div><h3>Divide the work</h3><p>A research assistant finds candidates. A reviewer checks each link and summary. They share one task record so the next assistant can pick up where they left off.</p></article>
-<article><div class="tag">03 / Verify</div><h3>Check the evidence</h3><p>The lead returns three accessible papers with a reason to read each one. If a link fails, the task stays open. Save the verified list and any gaps in your own workspace.</p></article>
-</div></section>
+<article><div class="tag">01 / Human &amp; lead</div><h3>Say what you need</h3><p>Talk to your Executive Lead. It understands your goals, agrees on what success looks like, and routes work to the right domain. You do not have to manage each agent yourself.</p></article>
+<article><div class="tag">02 / Domain leads &amp; workers</div><h3>Keep work moving</h3><p>Each domain has its own context, queue and accountable lead. Workers can operate across different AI platforms on independent tasks. Scheduled check-ins help resume work without waiting for a new human request.</p></article>
+<article><div class="tag">03 / Verification &amp; continuity</div><h3>Deliver, learn, repeat</h3><p>Verify results before calling work done. Record lessons and turn repeatable tasks into skills. A retrospective Follow-through Auditor checks for overlooked commitments so work is not forgotten between conversations.</p></article>
+</div>
+<aside class="example" aria-label="Real example"><div class="tag">A real example</div><h3>This website was built by Constellation.</h3><p>The Executive Lead assigned the site to a domain lead, which prepared and tested it. The Executive reviewed the actual files, published to GitHub Pages and verified the live page. Other domain work continued separately. This is an observed handoff, not proof that the entire system can yet run unattended.</p></aside>
+</section>
 <section id="start">
 <div class="tag">Start here</div><h2>Give your assistant the Seed.</h2>
 <p>Share the <a href="https://github.com/tkramsin/constellation-seed/blob/main/README.md">project README</a> with your assistant and add this request.</p>
