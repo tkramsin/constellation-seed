@@ -1,8 +1,8 @@
 # Recipe 01 — Organically Grown
 
-**Version:** 0.2 · **Date:** December 26, 2026 · **Recommended example for a fresh Constellation**
+**Version:** 0.2 · **Date:** December 26, 2026 · **Alternative for users who choose not to adopt the standard**
 
-An example of a small, self-contained, single-platform tree. It can live in one hosted assistant account, one local model on one machine, or a single provider's agent runtime. It can later become a cross-platform hive without changing its purpose.
+The optional alternative to the recommended [Cross-Platform Hive Mind](cross-platform-hive-mind-v0.2.md) standard. An example of a small, self-contained, single-platform tree. It can live in one hosted assistant account, one local model on one machine, or a single provider's agent runtime. It can later become a cross-platform hive without changing its purpose.
 
 ```text
 Human
