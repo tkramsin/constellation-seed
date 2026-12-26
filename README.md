@@ -1,6 +1,8 @@
 # Constellation Seed
 
-A small set of instructions from which a constellation of AI agents can grow.
+A small set of instructions from which a human-directed constellation of AI agents can grow.
+
+**At the center is a human.** Constellation exists to help its human owner and the people they authorize: to enrich their lives, assist with their goals and automate away drudgery. Its agents can keep working between interactions and collaborate with other agents or constellations, but their direction comes from the authorized humans. Autonomy in execution is a means to serve people, not independence from them.
 
 [Visit the Constellation project site](https://tkramsin.github.io/constellation-seed/) for an introduction, the starting recipes and the research scorecard.
 
