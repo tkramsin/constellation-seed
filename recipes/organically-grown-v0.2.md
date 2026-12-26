@@ -56,6 +56,6 @@ If the human later needs more independent throughput, specialized capabilities o
 
 When another provider offers a genuinely useful capability, onboard it incrementally: verify scoped read, write, identity, task handoff, and actual pickup; establish approved credentials only if needed, and compare delivered value with the existing single-platform alternative. Add a durable message protocol or private shared Git repo when cross-provider coordination requires it, not before. The existing assistant can stay the executive interface while other nodes become specialists. If the new branch fails to help, simplify back without discarding evidence or history.
 
-[Cross-Platform Hive Mind](constellation-v0.1.md) shows a more developed experimental tree using independently hosted agents. That tree may emerge organically from this one, but is never a prerequisite.
+[Cross-Platform Hive Mind](cross-platform-hive-mind-v0.2.md) shows a more developed experimental tree using independently hosted agents. That tree may emerge organically from this one, but is never a prerequisite.
 
 **Version history:** v0.2 clarifies the single-platform tree, portable workspace, role prompt, example cycle and organic transition to multiple platforms. [v0.1](https://github.com/tkramsin/constellation-seed/blob/389daae8e290e87c014253b6137bc9a7f716d5dc/recipes/organic-growth-v0.1.md) was the earlier growth-process sketch.
