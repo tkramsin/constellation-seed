@@ -10,6 +10,8 @@ Constellation also aims to give humans more control over their scattered informa
 
 [Visit the Constellation project site](https://tkramsin.github.io/constellation/) for an introduction, the starting recipes and the research scorecard.
 
+[Capability and cost guide (checked 2026-12-27)](references/capabilities-costs-2026-12-27.md): compare entry tiers, documented capabilities, and estimated costs. Recheck current official pricing, regional availability, and actual account functionality before advising a human or spending.
+
 **To begin:** Give this README to your AI assistant and say, “Read this and help me start my own Constellation.”
 
 Your assistant does not need any particular language model, agent platform, database, or hosting provider. Start with the tools you actually have.
