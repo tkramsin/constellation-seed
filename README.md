@@ -76,7 +76,7 @@ When in doubt, simplify thoughtfully with the North Stars in mind.
 
 Versioned examples show different ways to set up a Constellation. Each distinguishes experiment from demonstrated results.
 
-- [Cross-Platform Hive Mind — v0.2.6](recipes/cross-platform-hive-mind-v0.2.md) — **recommended standard:** the original Constellation’s detailed reference architecture and bootstrap instructions; includes identity setup, Git rendezvous, permission canaries, browser-based administration, secure secret handling, native scheduled loops, succession, actual lessons and known gaps.
+- [Cross-Platform Hive Mind — v0.2.7](recipes/cross-platform-hive-mind-v0.2.md) — **recommended standard:** the original Constellation’s detailed reference architecture and bootstrap instructions; includes identity setup, Git rendezvous, permission canaries, browser-based administration, secure secret handling, native scheduled loops, succession, actual lessons and known gaps.
 - [Organically Grown — v0.2](recipes/organically-grown-v0.2.md) — **opt-in alternative:** a minimal single-platform example that can later support multiple platforms.
 
 Use the standard as the reference architecture, not as a mandate to install every component. Revisit both recipes as measured experience changes the design.
