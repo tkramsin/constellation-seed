@@ -78,8 +78,10 @@ When in doubt, simplify thoughtfully with the North Stars in mind.
 
 Versioned examples show different ways to set up a Constellation. Each distinguishes experiment from demonstrated results.
 
-- [Cross-Platform Hive Mind — v0.2.7](recipes/cross-platform-hive-mind-v0.2.md) — **recommended standard:** the original Constellation’s detailed reference architecture and bootstrap instructions; includes identity setup, Git rendezvous, permission canaries, browser-based administration, secure secret handling, native scheduled loops, succession, actual lessons and known gaps.
+- [Cross-Platform Hive Mind — v0.2.8](recipes/cross-platform-hive-mind-v0.2.md) — **recommended standard:** the original Constellation’s detailed reference architecture and bootstrap instructions; includes identity setup, Git rendezvous, permission canaries, browser-based administration, secure secret handling, native scheduled loops, succession, actual lessons and known gaps.
 - [Organically Grown — v0.2](recipes/organically-grown-v0.2.md) — **opt-in alternative:** a minimal single-platform example that can later support multiple platforms.
+
+**Want to follow a coding task from your phone?** The [optional T3 Code walkthrough](recipes/cross-platform-hive-mind-v0.2.md#optional-t3-code-workflow) shows how the reference Constellation ran Codex on a persistent host using an existing subscription. You can also use the Codex CLI directly. Neither recipe requires a paid T3 plan.
 
 Use the standard as the reference architecture, not as a mandate to install every component. Revisit both recipes as measured experience changes the design.
 
