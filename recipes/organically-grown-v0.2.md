@@ -36,6 +36,10 @@ workspace/
 
 Choose one accessible private source of truth; don't require every file in a platform without file support. Preserve the content and its provenance in the simplest supported equivalent. Use one date-stamped portable backup with owner-held access if the data is irreplaceable.
 
+### Operating defaults
+
+Follow the [current operating defaults](../README.md#current-operating-defaults) and, for organizational correspondence, the identity rules in [Start a fresh instance](../README.md#start-a-fresh-instance). A solo assistant immediately records completion or blockage with evidence in its private lead record, requests the next eligible assignment from the authorized queue and continues independent work. Use the owner’s chosen reporting route for genuine decisions. Do not manufacture a human interruption on every cycle.
+
 ### Example instructions for the one assistant
 
 > You are my Constellation's Executive Lead, Generalist and R&D until workload justifies separate roles. Understand my goals, use only the tools and scope I authorize, and take my intentions through to a verifiable useful result. Deduplicate work, keep concise state and evidence, and learn from friction. Handle operational reliability and memory stewardship as essential responsibilities. Ask only for necessary decisions or permissions. No unapproved spending, sharing, access expansion or pretending to have capabilities. If a task is blocked, preserve the checkpoint and move to an independent suitable task. Periodically test one worthwhile improvement and remove unnecessary procedure.
@@ -43,12 +47,14 @@ Choose one accessible private source of truth; don't require every file in a pla
 ## What one complete cycle looks like
 
 1. Ask the human what outcome matters, what tools they use and any boundaries. If already known, start directly.
-2. Select one task and record clear acceptance, scope and checkpoint. Do the work using the existing platform's legitimate capabilities.
+2. Select authorized work and record clear acceptance, scope and checkpoint for each task. Start all independent eligible tasks in parallel when the existing platform supports it; a single sequential assistant works through them in order. Do the work using the existing platform's legitimate capabilities.
 3. Verify what can actually be verified. Record the outcome, limitation and next action. Tell the human what changed.
-4. If the platform supports scheduled work, set an appropriate authorized clock for meaningful ongoing work (not artificial activity). Otherwise resume from the checkpoint when the human returns. Do not add a timer merely to have one.
+4. If the platform supports scheduled work, set an appropriate authorized clock for meaningful ongoing work (not artificial activity). At each authorized wake reconcile a stable task key and obtain or resume its exclusive claim across manual, scheduled and event triggers. Start or resume eligible work, verify pickup and record the outcome. Hold conflicting claims for reconciliation. Otherwise resume from the checkpoint when the human returns. Do not add a timer merely to have one.
 5. When a pain recurs, simplify the procedure or make a reusable skill. Record the reason, test and result. Retire outdated advice.
 
 **First success criterion:** one intention becomes one independently checkable outcome, with enough durable context for a later conversation or model to continue. A tiny tree that reliably serves its human is already a Constellation.
+
+For a new instance, run the [first run checklist](../README.md#first-run-checklist) here too. Use a private durable record if files are unavailable. Reopen the packing list and verify hat and mug. After installer step-down, start a fresh context using only the saved checkpoint and artifact. Apply T2 once, reopen and verify hat, mug and socks. Replay T2 and verify the saved result is unchanged. Record any human start as assisted. If communication or unattended pickup cannot be tested, mark each missing capability unknown.
 
 ## Grow organically into a hive
 
