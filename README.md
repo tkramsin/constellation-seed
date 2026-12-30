@@ -1,5 +1,7 @@
 # Constellation Seed
 
+> **Constellation Seed has moved.** Start with the [current Seed](https://github.com/Phase-Interactive/constellation/tree/main/seed) or visit the [project website](https://phaseinteractive.com/constellation). Send new contributions to the [Phase Interactive repository](https://github.com/Phase-Interactive/constellation). The original guide and links below are preserved for historical reference.
+
 Instructions for setting up a human-directed Constellation of AI agents.
 
 **At the center is a human.** Constellation exists to help its human owner and the people they authorize: to enrich their lives, assist with their goals and automate away drudgery. Its agents can keep working between interactions and collaborate with other agents or constellations, but their direction comes from the authorized humans. Autonomy in execution is a means to serve people, not independence from them.
